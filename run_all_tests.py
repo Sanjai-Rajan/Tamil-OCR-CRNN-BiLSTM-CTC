@@ -69,7 +69,7 @@ def suites(browser: bool = True) -> list[tuple[str, str, list[str] | None, str]]
          [py] + UNIT + ["-v", "tests/test_diagnostics.py", "tests/test_line_geometry.py", "tests/test_slant_lines.py"], ""),
         ("training_code", "model, loss, metrics, synthetic generator (minimal smoke test); split audit; metric recomputation; pre-training check; training-step smoke test",
          [py] + UNIT + ["-v", "tests/test_minimal.py", "tests/test_check_split.py", "tests/test_recompute_eval_metrics.py", "tests/test_pretrain_check.py",
-                                 "tests/test_training_smoke.py"], ""),
+                                 "tests/test_training_smoke.py", "tests/test_finetune.py"], ""),
     ]
     if browser:
         why = browser_tools()
